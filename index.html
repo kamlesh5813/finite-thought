@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Finite Thought Drop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Drop one thought</h1>
+    <p class="subtitle">You only get one.</p>
+
+    <textarea
+      id="thought"
+      maxlength="140"
+      placeholder="Type it here…"
+    ></textarea>
+
+    <div class="footer">
+      <span id="count">140</span>
+      <button id="submit">Let it go</button>
+    </div>
+
+    <div id="message" class="hidden">
+      You don’t need to hold this anymore.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
